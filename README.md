@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="thumbnail29.png" width="800">
+</p>
 # 🧠 Digit Recognition using Random Forest (Glassmorphism UI)
 
 A modern **Machine Learning Web Application** that predicts handwritten digits (0–9) using a **Random Forest Classifier**, wrapped inside a **premium Glassmorphism UI built with Streamlit**.
@@ -102,6 +105,11 @@ streamlit run app.py
 Contributions are welcome! Feel free to fork this repo and improve the project.
 
 ---
+## 🔗 Links
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/senthamil45)
+- 🌍 [Portfolio](https://senthamill.vercel.app/)
+- 💻 [GitHub](https://github.com/selvan-01/digit-recognition-randomforest.git)
 
 ## ⭐ Support
 
